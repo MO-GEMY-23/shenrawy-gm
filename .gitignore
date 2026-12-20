@@ -1,4 +1,4 @@
-.zig-cache/
-zig-out/
-zig-pkg/
-*.o
+node_modules
+dist
+.env
+.DS_Store
